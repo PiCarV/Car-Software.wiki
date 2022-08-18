@@ -49,8 +49,8 @@ socket.emit("drive", 50);
 
 # Video Stream API
 
-The video stream is created using the MJPG Streamer
-https://github.com/meinside/rpi-mjpg-streamer
+The video stream is created using the uStreamer
+https://github.com/pikvm/ustreamer
 
 We can access the stream through `http://<PICAR IP>:8080`
 
